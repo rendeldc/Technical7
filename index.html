@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Vehicle Catalog</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+ 
+    <style>
+        /* ==========================================================================
+           Task 3: Bootstrap 5 Component Theme Matching
+           ========================================================================== */
+        .bs-card {
+            background-color: #1e293b !important;
+            border: 1px solid #334155 !important;
+            border-radius: 12px !important;
+            overflow: hidden;
+        }
+        .bs-card-title {
+            color: #f8fafc !important;
+        }
+        .bs-card-text {
+            color: #94a3b8 !important;
+        }
+        .bs-btn-danger {
+            background-color: #ef4444 !important;
+            border: none !important;
+            transition: background 0.2s ease !important;
+        }
+        .bs-btn-danger:hover {
+            background-color: #dc2626 !important;
+        }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-[#f8fafc] flex flex-col min-h-screen font-sans">
+ 
+    <header class="bg-[#1e293b] py-5 text-center border-b border-[#334155]">
+        <h1 class="text-[28px] font-bold">AutoSpec <span class="text-[#ef4444]">Catalog</span></h1>
+    </header>
+ 
+    <nav class="bg-[#1e293b] border-b border-[#334155]">
+        <ul class="list-none flex flex-col sm:flex-row sm:justify-center lg:justify-start lg:pl-5 py-2">
+            <li><a href="#" class="block text-center text-[#f8fafc] bg-[#ef4444] font-bold text-[15px] p-3 transition-colors">Dashboard</a></li>
+            <li><a href="#bootstrap-section" class="block text-center text-[#94a3b8] hover:text-[#f8fafc] hover:bg-[#ef4444] font-bold text-[15px] p-3 transition-colors">Bootstrap Vehicles</a></li>
+            <li><a href="#tailwind-section" class="block text-center text-[#94a3b8] hover:text-[#f8fafc] hover:bg-[#ef4444] font-bold text-[15px] p-3 transition-colors">Tailwind Vehicles</a></li>
+            <li><a href="#" class="block text-center text-[#94a3b8] hover:text-[#f8fafc] hover:bg-[#ef4444] font-bold text-[15px] p-3 transition-colors">Wiring Schematics</a></li>
+        </ul>
+    </nav>
+ 
+    <main class="container mx-auto px-4 py-8 max-w-[1200px] flex-grow">
+        
+        <section class="bg-[#1e293b] border border-[#334155] rounded-lg p-6 mb-12 shadow-lg">
+            <h2 class="text-2xl font-bold mb-3">Vehicle Specifications Hub</h2>
+            <p class="text-[#94a3b8] leading-relaxed mb-5">Access complete technical blueprints, performance data, and real-time powertrain diagnostics. This platform scales to deliver precise mechanical parameters, component alignments, and electronic wiring schematics seamlessly across all layout screens.</p>
+            <a href="#" class="inline-block bg-[#ef4444] hover:bg-[#dc2626] text-white font-bold px-6 py-3 rounded text-sm transition-colors">Browse Database</a>
+        </section>
+ 
+        <hr class="border-[#334155] my-12">
+ 
+        <section id="bootstrap-section" class="mb-16">
+            <div class="container py-3">
+                <header class="text-center mb-5 border-0 bg-transparent p-0">
+                    <h2 class="fw-bold text-uppercase tracking-wide text-white">Vehicle Platform Specifications</h2>
+                    <p class="text-secondary">Utilizing the Bootstrap 5 Responsive Card Layout</p>
+                </header>
+                
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="card bs-card h-100 shadow">
+                            <img src="https://thfvnext.bing.com/th/id/OIP.mtdXzX-So5e-r4NsFMD3AgHaE8?w=326&h=180&c=7&r=0&o=7&cb=thfvnextfalcon2&pid=1.7&rm=3" class="card-img-top object-cover" style="height: 200px;" alt="2.8L Diesel">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title bs-card-title fw-bold">2.8L Diesel Utility Platform</h5>
+                                <p class="card-text bs-card-text flex-grow-1">Technical specifications for the 4-cylinder, turbo-diesel engine setup. Includes fuel mapping tolerances, common-rail injection values, and high-load transmission gear structures.</p>
+                                <button class="btn bs-btn-danger text-white w-100 mt-3 py-2 fw-semibold">View Full Specs</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card bs-card h-100 shadow">
+                            <img src="https://thfvnext.bing.com/th/id/OIP.KKm_4WChoof1fsx-zZXPxAHaEm?w=290&h=186&c=7&r=0&o=7&cb=thfvnextfalcon2&pid=1.7&rm=3" class="card-img-top object-cover" style="height: 200px;" alt="1.5L Platform">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title bs-card-title fw-bold">1.5L Platform</h5>
+                                <p class="card-text bs-card-text flex-grow-1">Complete structural parameters detailing electronic throttle mechanisms, timing chain guides, fuel economy configuration tables, and general maintenance schedules for city platforms.</p>
+                                <button class="btn bs-btn-danger text-white w-100 mt-3 py-2 fw-semibold">View Full Specs</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card bs-card h-100 shadow">
+                            <img src="https://thfvnext.bing.com/th?id=OIF.2sscvh76D1aXCTOtW%2fAZ0Q&w=273&h=193&c=7&r=0&o=7&cb=thfvnextfalcon2&pid=1.7&rm=3" class="card-img-top object-cover" style="height: 200px;" alt="Relay System">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title bs-card-title fw-bold">Negative-Trigger Relay System</h5>
+                                <p class="card-text bs-card-text flex-grow-1">Electrical schematics mapping terminal configurations for auxiliary integrations. Outlines ground-controlled switching lines ideal for safe implementation of fog and park lighting rigs.</p>
+                                <button class="btn bs-btn-danger text-white w-100 mt-3 py-2 fw-semibold">View Full Specs</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+ 
+        <hr class="border-[#334155] my-12">
+ 
+        <section id="tailwind-section" class="mb-12">
+            <div class="container mx-auto py-3">
+                <header class="text-center mb-12">
+                    <h2 class="text-2xl md:text-3xl font-bold uppercase tracking-wider text-white">Vehicle Platform Specifications</h2>
+                    <p class="text-gray-400 mt-2 text-sm">Utilizing the Tailwind CSS Utility Responsive Card Layout</p>
+                </header>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-[#1e293b] rounded-xl overflow-hidden border border-[#334155] shadow-xl flex flex-col h-full transition-transform duration-200 hover:-translate-y-1">
+                        <img src="https://thfvnext.bing.com/th/id/OIP.mtdXzX-So5e-r4NsFMD3AgHaE8?w=326&h=180&c=7&r=0&o=7&cb=thfvnextfalcon2&pid=1.7&rm=3" class="w-full h-48 object-cover" alt="2.8L Diesel">
+                        <div class="p-5 flex flex-col flex-grow">
+                            <h5 class="text-xl font-bold mb-2 text-white">2.8L Diesel Utility Platform</h5>
+                            <p class="text-gray-400 text-sm flex-grow leading-relaxed">Technical specifications for the 4-cylinder, turbo-diesel engine setup. Includes fuel mapping tolerances, common-rail injection values, and high-load transmission gear structures.</p>
+                            <button class="w-full bg-red-500 hover:bg-red-600 text-white py-2 rounded-md font-semibold mt-4 transition-colors duration-200">View Full Specs</button>
+                        </div>
+                    </div>
+                    <div class="bg-[#1e293b] rounded-xl overflow-hidden border border-[#334155] shadow-xl flex flex-col h-full transition-transform duration-200 hover:-translate-y-1">
+                        <img src="https://thfvnext.bing.com/th/id/OIP.KKm_4WChoof1fsx-zZXPxAHaEm?w=290&h=186&c=7&r=0&o=7&cb=thfvnextfalcon2&pid=1.7&rm=3" class="w-full h-48 object-cover" alt="1.5L Platform">
+                        <div class="p-5 flex flex-col flex-grow">
+                            <h5 class="text-xl font-bold mb-2 text-white">1.5L Platform</h5>
+                            <p class="text-gray-400 text-sm flex-grow leading-relaxed">Complete structural parameters detailing electronic throttle mechanisms, timing chain guides, fuel economy configuration tables, and general maintenance schedules for city platforms.</p>
+                            <button class="w-full bg-red-500 hover:bg-red-600 text-white py-2 rounded-md font-semibold mt-4 transition-colors duration-200">View Full Specs</button>
+                        </div>
+                    </div>
+                    <div class="bg-[#1e293b] rounded-xl overflow-hidden border border-[#334155] shadow-xl flex flex-col h-full transition-transform duration-200 hover:-translate-y-1">
+                        <img src="https://thfvnext.bing.com/th?id=OIF.2sscvh76D1aXCTOtW%2fAZ0Q&w=273&h=193&c=7&r=0&o=7&cb=thfvnextfalcon2&pid=1.7&rm=3" class="w-full h-48 object-cover" alt="Relay System">
+                        <div class="p-5 flex flex-col flex-grow">
+                            <h5 class="text-xl font-bold mb-2 text-white">Negative-Trigger Relay System</h5>
+                            <p class="text-gray-400 text-sm flex-grow leading-relaxed">Electrical schematics mapping terminal configurations for auxiliary integrations. Outlines ground-controlled switching lines ideal for safe implementation of fog and park lighting rigs.</p>
+                            <button class="w-full bg-red-500 hover:bg-red-600 text-white py-2 rounded-md font-semibold mt-4 transition-colors duration-200">View Full Specs</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+ 
+    </main>
+ 
+    <footer class="bg-[#0f172a] text-[#94a3b8] text-center p-5 text-sm border-t border-[#334155]">
+        <p>2026 AutoSpec Technical Systems. Engineered for precision tracking.</p>
+    </footer>
+ 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
